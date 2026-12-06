@@ -2,7 +2,7 @@
 
 Tools and techniques for evaluating drone imagery, ODM reconstruction quality, and diagnosing reconstruction failures. Covers existing tools, ad hoc analyses, planned tooling, and 3D visualization approaches.
 
-Related docs: [[odm-maps-data-collection]] (map doc process), [[imagesets-data-collection]] (imageset doc process), [[experiments-house-model]] (experiment log and open issues).
+Related docs: [[odm-maps-data-collection]] (map doc process), [[imagesets-data-collection]] (imageset doc process), [house-model-experiments](https://github.com/symmatree/coordinator/blob/main/analysis/house-model-experiments.md) (experiment log and open issues).
 
 ---
 
@@ -254,4 +254,4 @@ ODM outputs are georeferenced (typically UTM via EPSG:32617 for our site). OpenS
 
 ## Index
 
-Part of [[data-collection]] (evaluation tools). Related: [[odm-maps-data-collection]], [[experiments-house-model]].
+Part of [[data-collection]] (evaluation tools). Related: [[odm-maps-data-collection]], [house-model-experiments](https://github.com/symmatree/coordinator/blob/main/analysis/house-model-experiments.md).
