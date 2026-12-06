@@ -1,6 +1,6 @@
 # Tiles host instability
 
-*Tracks resource-starvation lock-ups on the Tiles cluster — Proxmox **hosts** wedging (2026-06-29) and, since, **guests** (VMs) wedging or stalling. Following the [[experiments-house-model|house-experiments]] style: **events logged in one place**, then **theories-about-causes** with evidence for/against, then disproven ideas and diagnostic next steps. A topic closes when confirmed findings fully explain the behaviour.*
+*Tracks resource-starvation lock-ups on the Tiles cluster — Proxmox **hosts** wedging (2026-06-29) and, since, **guests** (VMs) wedging or stalling. Following the [house-experiments](https://github.com/symmatree/coordinator/blob/main/analysis/house-model-experiments.md) style: **events logged in one place**, then **theories-about-causes** with evidence for/against, then disproven ideas and diagnostic next steps. A topic closes when confirmed findings fully explain the behaviour.*
 
 Related: [[Tiles (proxmox)]], [[nuc-g3p-2]], [[nuc-g2p-1]], [[nuc-g2p-2]], [[alloy]], [[mimir]], [[loki]], [[guiding-principles]].
 

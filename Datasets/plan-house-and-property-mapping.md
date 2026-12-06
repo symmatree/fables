@@ -1,6 +1,6 @@
 # House and property mapping: overall plan
 
-**Experiment tracker for current (house) phase:** [[experiments-house-model]]
+**Experiment tracker for current (house) phase:** [house-model-experiments](https://github.com/symmatree/coordinator/blob/main/analysis/house-model-experiments.md)
 
 ---
 
@@ -60,7 +60,7 @@ So we can reason from summaries instead of raw maps and DroneLink UI:
 - **Images:** Already from EXIF: count, altitude range, bbox. Desired: blur/focus indicators; estimated ground speed (from EXIF timestamps + GPS or DroneLink).
 - **ODM:** Processing time, area, capture window, benchmarks (runtime per stage), options/boundary. Today this is manual paste; goal is a script that extracts it from ODM output and we add an "ODM run record" section to each map doc.
 
-Implementation tracked in tiles repo (public): [[experiments-house-model#Link to Deliverable 3 (data capture)]].
+Implementation tracked in tiles repo (public): [house-model-experiments, "Link to Deliverable 3 (data capture)"](https://github.com/symmatree/coordinator/blob/main/analysis/house-model-experiments.md#link-to-deliverable-3-data-capture).
 
 ---
 

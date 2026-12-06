@@ -107,7 +107,7 @@ Use this when you want to refresh or add the "ODM run record" section for maps t
    - Run: `polisher/.venv/bin/python polisher/facts/collect_odm_run_record.py {NAS_MOUNT}/odm-maps/{map_name}` (e.g. `/mnt/d/odm-maps/bond_ave-2026-02-21-house-2`).
    - If the script errors (e.g. missing `log.json` or `odm_report/stats.json`), the NAS folder may not be a full ODM "all" export; fix the source or skip that map and note it.
    - Open the map doc and find or add the heading `## ODM run record`. Replace everything under that heading (down to the next level-2 heading or end of file) with the script output. Do not change any other sections.
-3. **Optional:** After updating run records, fill the summary comparison table in [[experiments-house-model#Summary comparison table (run records)]] from the values in each map doc.
+3. **Optional:** After updating run records, fill the summary comparison table in [house-model-experiments, "Summary comparison table (run records)"](https://github.com/symmatree/coordinator/blob/main/analysis/house-model-experiments.md#summary-comparison-table-run-records) from the values in each map doc.
 
 ## Notes
 

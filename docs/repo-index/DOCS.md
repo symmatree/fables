@@ -36,7 +36,6 @@ coverage maps), and ODM reconstruction run records with drop-image logs.
 | Path | Summary | Link |
 |------|---------|------|
 | `Datasets/plan-house-and-property-mapping.md` | Staged mapping goals: Stage 1 house 3D model, Stage 2 surface heightfield, Stage 3 full ~10-acre property with woods | [plan-house-and-property-mapping.md](https://github.com/symmatree/fables/blob/main/Datasets/plan-house-and-property-mapping.md) |
-| `Datasets/experiments-house-model.md` | Experiment tracker for ODM house model iterations -- per-run table of collection params, ODM settings, and outcome notes | [experiments-house-model.md](https://github.com/symmatree/fables/blob/main/Datasets/experiments-house-model.md) |
 | `Datasets/privacy-review.md` | Privacy review covering what is and is not published from the aerial dataset | [privacy-review.md](https://github.com/symmatree/fables/blob/main/Datasets/privacy-review.md) |
 | `Datasets/imagesets-bond_ave-*.md` | Per-imageset records (15 files, 2022-2026): GPS-tagged image inventory, EXIF summary, coverage map, flight notes | [Datasets/](https://github.com/symmatree/fables/blob/main/Datasets/) |
 | `Datasets/odm-maps-bond_ave-*/` | Per-ODM-run records (4 subdirs): reconstruction quality metrics, dropped-image logs, map preview | [Datasets/](https://github.com/symmatree/fables/blob/main/Datasets/) |
