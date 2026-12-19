@@ -22,7 +22,7 @@ next to the code and flight-controller config that implement them. Edit them the
 
 ## What is still here
 
-`attachments/` stays in this repo -- vendor manuals, datasheets, and log artifacts, ~38 MB
+`attachments/` stays in this repo -- vendor manuals, datasheets, and log artifacts, ~71 MB
 of re-downloadable reference material that coordinator's `check-added-large-files` guard
 keeps out. The moved documents link to it by absolute URL, so those citations keep working.
 [`flight-analysis-loiter-around.html`](flight-analysis-loiter-around.html), a rendered
